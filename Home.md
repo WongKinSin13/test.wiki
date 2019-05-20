@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-Javadoc is here
+Javadoc is here [JavaDoc](RTProjectJavaDoc/index.html)
